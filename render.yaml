@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: unity-dl-probe
+    runtime: python
+    plan: free
+    region: oregon
+    buildCommand: ""
+    startCommand: "python main.py"
+    envVars:
+      - key: PROBE_URL
+        sync: false
